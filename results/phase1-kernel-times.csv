@@ -1,0 +1,13 @@
+mode,category,dispatches_3_steps,ms_per_step,pct_kernel_time
+bf16,gemm,1362,1815.798,57.079
+bf16,flash,168,724.782,22.783
+bf16,other,4052,640.622,20.138
+w8a8,flash,168,724.839,22.064
+w8a8,other,4391,641.462,19.526
+w8a8,rescale,4086,594.055,18.083
+w8a8,gemm,1878,547.787,16.675
+w8a8,activation_quant,5448,539.408,16.42
+w8a8,activation_scale,5448,119.55,3.639
+w8a8,input_cast,1362,64.607,1.967
+w8a8,output_cast,1362,51.538,1.569
+w8a8,padding,1044,1.921,0.058

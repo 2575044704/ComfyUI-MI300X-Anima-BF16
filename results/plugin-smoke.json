@@ -1,0 +1,28 @@
+{
+  "entry_point": "ComfyUI HTTP /prompt",
+  "preset": "gfx942.csv",
+  "verified_registered_solutions": 10,
+  "online_search": false,
+  "sampler_steps": 30,
+  "progress_display_s_per_it": 2.24,
+  "submit_to_four_png_seconds": 120.75249396200525,
+  "history_status": "success",
+  "outputs": [
+    {
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "width": 1536,
+      "height": 1024
+    }
+  ]
+}
